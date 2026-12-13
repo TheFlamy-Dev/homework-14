@@ -1,0 +1,155 @@
+html {
+  font-family: Ubuntu, sans-serif;
+  font-weight: 400;
+}
+
+body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  min-width: 340px;
+  min-height: 100vh;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+.container {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.section {
+  margin-bottom: 140px;
+}
+
+.title-large {
+  max-width: 596px;
+  margin-bottom: 40px;
+  font-size: 48px;
+  font-family: Oswald;
+  font-weight: 600;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+}
+
+.title-medium {
+  font-family: Oswald, sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 115%;
+  text-transform: uppercase;
+  color: #2c332f;
+}
+
+.text {
+  font-family: Ubuntu, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: #2c332f;
+}
+
+.button:not(:disabled):active {
+  background-color: #2580cf;
+}
+
+button.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.decor::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: calc(50% - 250px);
+  height: 48px;
+  background: url(../images/decor-icon.svg) repeat-x;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline-color: #3596ed;
+  outline-offset: 1px;
+}
+
+@media (width <= 992px) {
+  .container {
+    max-width: 768px;
+  }
+
+  .section {
+    margin-bottom: 100px;
+  }
+
+  .title-medium {
+    font-size: 24px;
+  }
+}
+
+@media (width <= 768px) {
+  .container {
+    max-width: 576px;
+  }
+
+  .title-large {
+    font-size: 42px;
+    margin-bottom: 30px;
+  }
+
+  .home-page .title-large {
+    text-align: center;
+    max-width: inherit;
+  }
+
+  .title-medium {
+    font-size: 22px;
+  }
+
+  .section {
+    margin-bottom: 80px;
+  }
+}
+
+@media (width <= 576px) {
+  .section {
+    margin-bottom: 60px;
+  }
+
+  .title-large {
+    font-size: 36px;
+  }
+
+  .title-medium {
+    font-size: 20px;
+  }
+}
